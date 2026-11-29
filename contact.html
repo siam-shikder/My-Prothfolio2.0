@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Siam Shikder, Web Developer</title>
+<meta name="description" content="Web developer portfolio of Siam Shikder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Hind+Siliguri:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">&lt;siam /&gt;</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="work.html">My Work</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Let's <em>build something</em></h1>
+      <p class="sub">Tell me about your project and I'll reply soon.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap contact-grid">
+      <form id="contactForm">
+        <label>Your name <input name="name" required autocomplete="name"></label>
+        <label>Your email <input name="email" type="email" required autocomplete="email"></label>
+        <label>Message <textarea name="message" required></textarea></label>
+        <button class="btn primary" type="submit">Send message</button>
+      </form>
+      <!-- email ar link gulo nijer ta diye replace koro -->
+      <ul class="social">
+        <li><a href="mailto:siamahmedbd0001@gmail.com">siamahmedbd0001@gmail.com</a></li>
+        <li><a href="https://wa.me/8801714596169" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://github.com/yourprofile" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/siamsikder2.0" target="_blank" >Facebook</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">&copy; <span id="year"></span> Siam Shikder. Built with HTML, CSS and JavaScript.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
